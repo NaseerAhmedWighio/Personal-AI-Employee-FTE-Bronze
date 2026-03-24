@@ -1,0 +1,14 @@
+Sample Invoice
+
+Date: March 23, 2026
+Invoice #: INV-2026-001
+
+Client: Acme Corporation
+Amount: $1,500.00
+
+Description:
+- Web development services
+- 10 hours @ $150/hour
+
+Payment Terms: Net 30
+Due Date: April 22, 2026
